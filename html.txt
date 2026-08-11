@@ -1,0 +1,209 @@
+1.What is html
+2.types of tags
+3.attributes
+4.element
+5.Heading tags,p,pre,marquee
+4.formating tags
+5. List tables
+6.anchor tags
+7.types elements
+8.multimedia tags
+9.form
+10.patterns
+
+
+Markup Language? => set of rules written by using tags
+-------------------
+--> HTML stands for hyper text markup languages it is used to make the static web pages(which
+do not perform any operations)
+
+--> syntax of tag : <tagname>
+paired tag ---> <opening tag></closing tag>
+ 
+unpaired tag --> <opening tag> or </closing tag>
+
+<!Doctype> it repesents the current version of html . we put ! symbol because it is not a tag form
+
+
+<pre> tag --> preserves the space and line
+
+
+<marquee> --> enable the text to scroll
+
+
+
+
+
+Attribute :
+------------
+It is nothing but a it gives the special meaning about the tag and also it changes the 
+behaviour of the tag.
+
+<opening tag>Text</closing tag>  ----> This is called Element
+<opening tag attributeName = "value">Text</closing tag>  -----> is kown as a Element 
+
+
+
+
+<h1>Heading1</h1>
+    <p>html stands for hyper text markup language</p>
+
+    <pre>html stands           for hyper text markup language
+    </pre>
+
+    <marquee behaviour = "scroll" direction = "right">html stands for hyper text markup language</marquee>
+
+
+
+
+Types of List:
+----------------
+
+1.ordered ----> li -> list items
+
+ Ex:<ol type="1" start = "3" reversed>
+        <li>snehitha</li>
+        <li>Reddy</li>
+        <li>Nimmala</li>
+    </ol>
+
+
+2.unordered ---> li -> only "type" attribute is present
+    <ul type = "circle"> 
+        <li>snehitha</li>
+        <li>reddy</li>
+        <li>Nimmala</li>
+    </ul>
+
+
+
+
+
+3.Description list:
+<dl>
+        <dt>HTML:</dt>
+        <dd>Hyper Text Mark Up Language</dd>
+    </dl>
+
+
+
+
+
+*** viewport = 1530px
+
+
+TABLE:
+=======
+
+1.
+<table border = "2px" cellspacing= "0px" cellpadding = "20px" width = "500px" height = "500px">
+        <tr>
+            <th>Sl.No</th>
+            <th>Name</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>snehitha</td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>ammu</td>
+            <td>80</td>
+        </tr>
+    </table>
+
+
+
+
+
+
+
+
+
+
+2.rowspan,colspan --> is used to merge the rows ans colums accordingly
+
+<table border = "2px" cellspacing= "0px" cellpadding = "20px" >
+        <tr>
+            <th>sl.no</th>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+
+        <tr>
+            <th rowspan="2">Name</th>
+            <td colspan="2">Ravi</td>
+            <!-- <td>Teja</td> -->
+        </tr>
+        <tr> 
+            <!-- <th>Marks</th> -->
+            <td colspan="2">35</td>
+            <!-- <td>35</td> -->
+        </tr>
+    </table>
+
+
+
+
+3.
+<table border="2px" cellspacing = "0">
+        <tr>
+            <td colspan="6"><center>Time Table</center></td>
+            <!-- <td>Time Table</td>
+            <td>Time Table</td>
+            <td>Time Table</td>
+            <td>Time Table</td>
+            <td>Time Table</td> -->
+        </tr>
+        <tr>
+            <td rowspan="6">Hours</td>
+            <td>Mon</td>
+            <td>Tues</td>
+            <td>Wed</td>
+            <td>Thurs</td>
+            <td>Fri</td>
+        </tr>
+        <tr>
+            <!-- <td>Hours</td> -->
+            <td>Science</td>
+            <td>maths</td>
+            <td>Sciencs</td>
+            <td>Maths</td>
+            <td>Arts</td>
+        </tr>
+        <tr>
+            <!-- <td>Hours</td> -->
+            <td>Science</td>
+            <td>maths</td>
+            <td>Sciencs</td>
+            <td>Maths</td>
+            <td>Arts</td>
+        </tr>
+        <tr>
+            <!-- <td>Hours</td> -->
+            <td colspan="5"><center>Lunch</center></td>
+            <!-- <td>Lunch</td>
+            <td>Lunch</td>
+            <td>Lunch</td>
+            <td>Lunch</td> -->
+        </tr>
+        <tr>
+            <!-- <td>Hours</td> -->
+            <td>Science</td>
+            <td>maths</td>
+            <td>Sciencs</td>
+            <td>Maths</td>
+            <td rowspan="2">Projects</td>
+        </tr>
+        <tr>
+            <!-- <td>Hours</td> -->
+            <td>Science</td>
+            <td>maths</td>
+            <td>Sciencs</td>
+            <td>Maths</td>
+            <!-- <td>Projects</td> -->
+        </tr>
+    </table>
