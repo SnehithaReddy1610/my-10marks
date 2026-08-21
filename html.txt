@@ -207,3 +207,81 @@ TABLE:
             <!-- <td>Projects</td> -->
         </tr>
     </table>
+
+
+
+
+
+DAY-3
+==========
+MULTIMEDIA
+
+1. The path which present in the current folder is  called relative path.(here we use ./)
+     If we want to go to another tab we use target (self-> self will we by default, i.e same tab),
+    (blank -> blank will take and go to the another tab)
+2. If we want to use the file outside the folder we use "../".
+3. The combination of protocol , domain, is called absolute path which we give in the anchor
+    tag . where we tell the text where to go.
+4. Anchor tag is used to go from one page to another page
+
+
+AUDIO TAG
+=========
+1. This will be used with relative path
+controls -> used to display the udio buttons to play
+autoplay -> will play the audio automatically
+loop -> will run the audio continuosly
+
+
+
+     <audio controls>
+    <source src="./mul-1.mp3" >
+
+     </audio>     -> Correct way to write because some devices will not accept  the syntax in single line
+
+
+VIDEO TAG
+=========
+Same as audio . It as poster but it will not work with autoplay
+
+
+IMAGE TAG
+==========
+1. It is a unpaired tag
+
+
+
+<!-- <a href="./mul.html" target="_blank" >Click me</a> -->
+    <!-- <h3>HTML</h3> -->
+     <!-- <a href="https://en.wikipedia.org/wiki/HTML">html</a> -->
+
+
+     <!-- <audio src="./mul-1.mp3" controls loop muted></audio> -->
+
+<!-- 
+     <audio controls>
+    <source src="./mul-1.mp3" >
+
+     </audio> -->
+
+     <!-- <video src="https://pixabay.com/videos/download/video-370702_medium.mp4" controls width="500px" height="500px"></video> -->
+
+     <!-- <video controls width="300px"  poster="https://media.istockphoto.com/id/515272978/photo/young-dusky-leaf-mokey.jpg?s=612x612&w=0&k=20&c=uM4I2uGdaiiWWZR_bvR_1JbBJ2CtTl-vwt5IC_tbpj4=">
+        <source src="https://cdn.pixabay.com/video/2026/08/15/370702_large.mp4" type="video/mp4">
+        </video> -->
+
+
+
+        <!-- <img src="https://ktastro.blob.core.windows.net/images/Celebrity/RamCharan.png" height="300px" width="300px" alt="cherry"> -->
+
+IFRAME TAG
+==========
+<iframe src="" name="teju" frameborder="2"></iframe>
+    <a href="https://en.wikipedia.org/wiki/HTML" target="teju">Html</a>
+
+
+
+ 
+
+
+
